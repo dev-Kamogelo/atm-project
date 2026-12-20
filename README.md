@@ -14,11 +14,11 @@ Phase 1 in progress. Java terminal version.
 - Reject deposit amount that is zero or negative
 - Reject deposit below R50 minimum
 - Print updated balance after successful deposit
+- Withdraw flow with insufficient funds check
+- Menu for deposit, withdraw, and balance
 
 ## Planned
 
-- Withdraw flow with insufficient funds check
-- Menu for deposit, withdraw, and balance
 - TypeScript ATM screen with Vite
 - Spring Boot API connection
 - Database and transaction history
@@ -53,8 +53,8 @@ java App.java
 
 - [x] Project setup and GitHub repo
 - [x] Deposit logic
-- [ ] Withdraw logic
-- [ ] Menu
+- [x] Withdraw logic
+- [x] Menu
 - [ ] TypeScript screen
 - [ ] API connection
 - [ ] Database and history
