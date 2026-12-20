@@ -16,13 +16,13 @@ Phase 1 in progress. Java terminal version.
 - Print updated balance after successful deposit
 - Withdraw flow with insufficient funds check
 - Menu for deposit, withdraw, and balance
+- PIN check
 
 ## Planned
 
 - TypeScript ATM screen with Vite
 - Spring Boot API connection
 - Database and transaction history
-- PIN check
 - Tests and demo screenshots
 
 ## Tech Stack
@@ -58,4 +58,4 @@ java App.java
 - [ ] TypeScript screen
 - [ ] API connection
 - [ ] Database and history
-- [ ] PIN and tests
+- [] PIN and tests
