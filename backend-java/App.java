@@ -9,21 +9,36 @@ public class App {
         int correctPin = 1234;
         int balance = 1000;
         char currency = 'R';
+        int enteredPin;
+        int attempts = 0;
+        boolean isAuthenticated = false;
+        boolean isSessionActive = false;
 
-        System.out.print("Enter PIN: ");
-        int enteredPin = scanner.nextInt();
+        do {
+            System.out.print("Enter PIN: ");
+            enteredPin = scanner.nextInt();
+            attempts++;
 
-        if (enteredPin != correctPin){
-            System.out.println("Incorrect PIN");
-        }
-        else{
+            if(enteredPin == correctPin){
+                isAuthenticated = true;
+                isSessionActive = true;
+            }
+            else {
+                System.out.println("Incorrect PIN. Attempts Left: " + (3 - attempts));
+            }
 
+        }while (attempts < 3 && !isAuthenticated) ;
+
+        if(isAuthenticated){
             System.out.println("Welcome to your bank");
+        }
+        while(isAuthenticated && isSessionActive){
 
             System.out.println("1. Deposit");
             System.out.println("2. Withdraw");
             System.out.println("3. Check balance");
             System.out.println("4. Exit");
+
             System.out.print("Choose: ");
             int choice = scanner.nextInt();
 
@@ -78,10 +93,16 @@ public class App {
             }
             else if(choice == 4){
                 System.out.println("Thank you... Goodbye");
+                isSessionActive = false;
             }
             else {
                 System.out.println("Invalid choice");
             }
+        }
+
+
+        if (!isAuthenticated){
+            System.out.println("Card is locked please contact or visit your bank");
         }
 
         scanner.close();

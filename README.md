@@ -58,4 +58,4 @@ java App.java
 - [ ] TypeScript screen
 - [ ] API connection
 - [ ] Database and history
-- [] PIN and tests
+- [x] PIN and tests
